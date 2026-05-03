@@ -1,0 +1,42 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+cmd/server/server
+cmd/custody-service/custody-service
+
+# Test binary
+*.test
+
+# Output of go coverage
+*.out
+
+# Dependency directories
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment & secrets
+.env
+*.env.local
+*.env.production
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated code (keep regenerate on build)
+db/generated/
+gen/
+
+# Docker volumes
+pgdata/
+
+# Temporary files
+tmp/

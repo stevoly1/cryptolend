@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+package custody.v1;
+
+option go_package = "github.com/stevoly1/cryptolend/gen/custody/v1;custodyv1";
+
+service CustodyService {
+  rpc CreateAddress(CreateAddressRequest) returns (CreateAddressResponse);
+  rpc SignTransaction(SignTransactionRequest) returns (SignTransactionResponse);
+}
+
+message CreateAddressRequest {
+  string user_id = 1;
+  string asset = 2;
+}
+
+message CreateAddressResponse {
+  string address = 1;
+}
+
+message SignTransactionRequest {
+  string transaction_hex = 1;
+  string asset = 2;
+  string reason = 3;
+}
+
+message SignTransactionResponse {
+  string signed_hex = 1;
+}
